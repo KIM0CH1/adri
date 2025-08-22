@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para Adriana</title>
+
+  <!-- Fuentes (románticas y legibles) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Corazones flotando -->
+  <div id="hearts-layer" aria-hidden="true"></div>
+
+  <!-- Portada -->
+  <header class="hero" id="inicio">
+    <div class="hero-inner">
+      <h1 class="title">Para <span class="name">Adriana</span></h1>
+      <p class="subtitle">
+        <span id="typewriter" data-texto='Eres mi lugar favorito.'>
+          <!-- Texto se escribe con efecto -->
+        </span>
+      </p>
+
+      <a href="#galeria" class="cta">Ver recuerdos</a>
+      <div class="scroll-hint" aria-hidden="true">↓</div>
+    </div>
+  </header>
+
+  <!-- Galería (sin fotos aún, con placeholders) -->
+  <section class="section" id="galeria">
+    <div class="section-head">
+      <h2>Nuestros momentos</h2>
+      <p class="section-note">Sigamos creando mas recuerdos</p>
+    </div>
+
+    <div class="gallery-grid">
+  <figure><img src="img/1c5ba715-dc80-4e10-9e5f-8dab1758ea3c.jpg" alt=""></figure>
+  <figure><img src="img/50798f6e-a9d5-4d41-bf68-9000d9130b83.jpg" alt=""></figure>
+  <figure><img src="img/612119ec-f8dc-4a89-8b76-bee98775fcb4.jpg" alt=""></figure>
+  <figure><img src="img/63305699-bead-4cf0-842b-1e38f30753ec.jpg" alt=""></figure>
+	<figure><img src="img/e5f38e9e-a110-496b-8ece-782b0aa8ad13.jpg" alt=""></figure>
+		<figure><img src="img/eb22c39d-a096-45ca-8625-bb77c284cc62.jpg" alt=""></figure>
+</div>
+
+  </section>
+
+  <!-- Botón sorpresa con dedicatoria oculta -->
+  <section class="section" id="sorpresa">
+    <div class="section-head">
+      <h2>Un pequeño secreto</h2>
+      <p class="section-note">Toca el botón para abrir la carta ✨</p>
+    </div>
+
+    <div class="surprise-card" aria-live="polite">
+      <button class="reveal-btn" id="reveal-btn" type="button" aria-controls="dedicatoria" aria-expanded="false">
+        Abrir mi dedicatoria
+      </button>
+
+      <div class="dedicatoria" id="dedicatoria" hidden>
+        <h3>Para ti</h3>
+        <p>
+          	Desde que te conocí, todo se siente un poquito más bonito. Me encanta 
+			pasar tiempo contigo por mas corto qu este sea, haces que siempre haya 
+			una sonrisa en mi rostro. Eres mi persona favorita y quiero que estes a mi lado.   
+          	Me gusta todo de ti, tu forma de ser, tu sonrisa y la manera en que te esfuerzas
+			cada dia. 💖
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final dulce -->
+  <section class="finale" id="final">
+    <p class="final-text">Te quiero mucho <span class="heart">❤️</span></p>
+    <p class="sig">— Con cariño: Franco</p>
+  </section>
+
+  <footer class="footer">
+    <a href="#inicio" class="back-to-top" aria-label="Volver a inicio">Volver arriba ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
